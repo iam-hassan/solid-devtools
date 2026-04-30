@@ -8,7 +8,6 @@ export default withSolid({
 		alias({
 			entries: {
 				"@shared": path.resolve(__dirname, "..", "shared"),
-				"@": path.resolve(__dirname, "src"),
 			},
 		}),
 	],
