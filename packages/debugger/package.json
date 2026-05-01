@@ -54,7 +54,8 @@
 		"@solid-primitives/rootless": "^1.1.0",
 		"@solid-primitives/scheduled": "^1.0.0",
 		"@solid-primitives/utils": "^2.0.3",
-		"@solid-devtools/locator": "^0.0.1"
+		"@solid-devtools/locator": "^0.0.1",
+		"@solid-devtools/extension-adapter": "^0.0.1"
 	},
 	"packageManager": "pnpm@7.1.5"
 }
