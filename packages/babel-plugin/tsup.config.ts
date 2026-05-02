@@ -1,8 +1,3 @@
-import { defineConfig } from "tsup"
+import defineConfig from "../../configs/tsup.config"
 
-export default defineConfig({
-	clean: true,
-	dts: "src/index.ts",
-	format: ["cjs"],
-	entryPoints: ["src/index.ts"],
-})
+export default defineConfig("ts", "cjs")
