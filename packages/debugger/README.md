@@ -4,7 +4,7 @@
   </p>
 </a>
 
-# solid-devtools
+# @solid-devtools/debugger
 
 A runtime package, used to get information and track changes of the Solid's reactivity graph. It's a cornerstone of the rest of the packages.
 
