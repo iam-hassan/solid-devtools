@@ -5,10 +5,11 @@
   "license": "MIT",
   "author": "Damian Tarnawski <gthetarnav@gmail.com>",
   "contributors": [],
+  "type": "module",
   "scripts": {
     "dev": "vite --port 3333",
-    "build": "npm run clear && vite build && node scripts/zip",
-    "clear": "rimraf dist dist.zip",
+    "build": "npm run clean && vite build && node scripts/zip",
+    "clean": "rimraf dist dist.zip",
     "test": "vitest",
     "typecheck": "tsc --noEmit"
   },
