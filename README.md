@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@thetarnav](https://github.com/thetarnav) in [thetarnav/solid-devtools](https://github.com/thetarnav/solid-devtools).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 <p>
   <img width="100%" src="https://assets.solidjs.com/banner?type=Developer%20Tools&background=tiles&project=%20" alt="Solid Developer Tools">
 </p>
